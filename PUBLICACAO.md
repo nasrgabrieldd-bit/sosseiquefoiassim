@@ -42,3 +42,9 @@ Para cada vídeo pendente no YouTube (ordem: data mais próxima primeiro; só os
 4. Erro "upload quota exceeded" (400) ou 429: pare, não tente mais vezes no dia. Mande ao fundador o vídeo (`SendUserFile`) e o texto da seção YouTube para ele subir pelo YouTube Studio, e marque `youtube: "manual"`.
 
 Vídeos longos (16:9, ≥ 4 min) sobem pelo mesmo caminho, sem `#shorts` no título. O canal precisa de verificação por telefone para vídeos acima de 15 min.
+
+### Situação do YouTube em 01/12/2026
+- A URL raw como `s3key` falhou em tentativas anteriores. Em 01/12 o MP4 foi enviado ao armazenamento do Composio (`upload_local_file` no `COMPOSIO_REMOTE_WORKBENCH`, que devolve um `s3key` válido). `YOUTUBE_UPLOAD_VIDEO` e `YOUTUBE_MULTIPART_UPLOAD_VIDEO` aceitaram o envio, mas o vídeo virou "Deleted video" em menos de 2 min. A causa não foi identificada.
+- `uploadStatus: uploaded` não confirma nada. Só marque `youtube: "agendado"` depois que `videos?part=status,processingDetails` devolver o vídeo com processamento concluído.
+- No canal há 4 envios antigos privados, parados em "processing" com duração zero: dATr9jn39NU, Qnf4w70BbwQ, Ae_t3FM4mxk e xj-3CJnM3Jc. Não contam como publicados.
+
