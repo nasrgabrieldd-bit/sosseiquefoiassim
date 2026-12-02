@@ -346,21 +346,21 @@
   "id": "SSA-037",
   "data": "2026-12-01",
   "hora": "12:00",
-  "status": "agendado IG+TikTok (Zernio, 01/12), YouTube manual",
+  "status": "publicado IG+TikTok (confirmado no Zernio em 02/12), YouTube manual",
   "zernio_post": "6b0e845c9261cf4560fcdbd2",
-  "instagram": "agendado",
-  "tiktok": "agendado",
+  "instagram": "publicado",
+  "tiktok": "publicado",
   "youtube": "manual: em 01/12 o Composio aceitou 2 uploads (UPLOAD e MULTIPART, com arquivo enviado pelo próprio Composio) e o YouTube descartou os dois (K4IZCLzxrJg, LAPcI0A-czE); subir pelo YouTube Studio"
  },
  {
   "id": "SSA-038",
   "data": "2026-12-01",
   "hora": "19:00",
-  "status": "agendado IG+TikTok (Zernio, 01/12), YouTube manual",
+  "status": "publicado IG+TikTok (confirmado no Zernio em 02/12), YouTube manual",
   "evento": "Última rodada do Brasileirão, 02/12, todos os jogos às 21h30",
   "zernio_post": "6b0e8486dec49528af3518f1",
-  "instagram": "agendado",
-  "tiktok": "agendado",
+  "instagram": "publicado",
+  "tiktok": "publicado",
   "youtube": "manual: upload não tentado em 01/12 (teste com o SSA-037 descartado pelo YouTube); subir pelo YouTube Studio"
  },
  {
@@ -446,28 +446,38 @@
   "id": "SSA-047",
   "data": "2026-12-06",
   "hora": "12:00",
-  "status": "pendente",
-  "evento": "Final da Copa do Brasil, Grêmio x Palmeiras, 06/12, Mané Garrincha"
+  "status": "agendado IG+TikTok (Zernio, 02/12)",
+  "evento": "Final da Copa do Brasil, Grêmio x Palmeiras, 06/12, Mané Garrincha",
+  "zernio_post": "6b0fd438df0075cf3e52ced6",
+  "instagram": "agendado",
+  "tiktok": "agendado"
  },
  {
   "id": "SSA-048",
   "data": "2026-12-06",
   "hora": "19:00",
-  "status": "pendente"
+  "status": "agendado IG+TikTok (Zernio, 02/12)",
+  "zernio_post": "6b0fd439d8649fa4181a2159",
+  "instagram": "agendado",
+  "tiktok": "agendado"
  },
  {
   "id": "SSA-049",
   "data": "2026-12-07",
   "hora": "12:00",
-  "status": "pendente",
-  "evento": "véspera de Natal (25/12) se aproximando — Apollo 8 e a foto Earthrise, 24/12/1968"
+  "status": "retido: revisar antes de agendar",
+  "evento": "véspera de Natal (25/12) se aproximando — Apollo 8 e a foto Earthrise, 24/12/1968",
+  "motivo": "A 1ª frase da cena 1 diz \"nenhum humano via há sempre\" (erro de texto, também na descrição/legenda). Corrigir o roteiro (ex.: \"que nenhum humano tinha visto antes\"), narrar de novo, renderizar e atualizar posts.md antes de agendar (sai 07/12 12h)."
  },
  {
   "id": "SSA-050",
   "data": "2026-12-07",
   "hora": "19:00",
-  "status": "pendente",
-  "evento": "clima de Natal — mito de que a Coca-Cola inventou o Papai Noel vermelho"
+  "status": "agendado IG+TikTok (Zernio, 02/12)",
+  "evento": "clima de Natal — mito de que a Coca-Cola inventou o Papai Noel vermelho",
+  "zernio_post": "6b0fd439d8649fa4181a2160",
+  "instagram": "agendado",
+  "tiktok": "agendado"
  },
  {
   "id": "SSA-051",
